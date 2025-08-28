@@ -6,7 +6,7 @@ export default function Home() {
     { title: "GitHub", url: "https://github.com/JoaoCruz3657" },
     { title: "LinkedIn", url: "https://www.linkedin.com/in/jo%C3%A3o-gabriel-383b5b244/" },
     { title: "Instagram", url: "https://www.instagram.com/imnot.cruz7" },
-    { title: "Meu Blog", url: "https://seusite.com" },
+    { title: "Meu Blog", url: "/blog" },
   ];
 
   return (

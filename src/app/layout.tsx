@@ -1,9 +1,11 @@
 import "./globals.css";
 import { ParticlesBackground } from "@/components/ParticlesBackground";
+import { PageTransition } from "@/components/PageTransition";
 
 export const metadata = {
-  title: "Eu Links",
+  title: "Meus-Links",
   description: "Todos os meus links em um só lugar",
+  viewport: "width=device-width, initial-scale=1.0",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -18,7 +20,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         {/* Conteúdo principal */}
         <main className="w-full max-w-md flex flex-col items-center gap-6 p-6 relative z-10">
-          {children}
+          <PageTransition>{ children }</PageTransition>
         </main>
       </body>
     </html>
